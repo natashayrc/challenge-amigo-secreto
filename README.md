@@ -20,3 +20,14 @@ TECNOLOGIAS UTILIZADAS
 * CSS – Estilo e layout.
 
 * JavaScript – Lógica do projeto: adicionar amigos, atualizar lista e sortear amigo.
+
+COMO FUNCIONA
+
+* O array amigos armazena os nomes adicionados pelo usuário.
+
+* A função adicionarAmigo() valida o campo, adiciona o nome ao array e atualiza a lista na tela.
+
+* A função atualizarLista() percorre o array e cria elementos <li> dinamicamente para mostrar os amigos.
+
+* A função sortearAmigo() escolhe aleatoriamente um amigo do array usando Math.random() e exibe o resultado no HTML.
+
